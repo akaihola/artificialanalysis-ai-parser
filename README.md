@@ -70,6 +70,10 @@ Top model: Claude Opus 5 (max) (Anthropic)
 
 ## models.json structure
 
+Models from a successful live Artificial Analysis scrape share the same
+`scraped_at` ISO 8601 timestamp in UTC. Replaying a saved Artificial Analysis
+dump omits it.
+
 Each entry:
 
 | Field | Description |

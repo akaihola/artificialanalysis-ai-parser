@@ -278,6 +278,7 @@
     padding: 9px 28px; border-top: 1px solid var(--line); color: var(--fg-3); font-size: 11px;
   }
   footer a { color: var(--fg-2); }
+  #data-freshness { display: block; color: var(--fg-2); }
   .footer-links { display: flex; gap: 20px; white-space: nowrap; }
   .footer-links > a:last-child { color: var(--accent); }
 
@@ -653,8 +654,10 @@
         </div>
       </section>
       <footer>
-        <span>Data from <a href="https://artificialanalysis.ai/" target="_blank" rel="noreferrer">Artificial Analysis</a>.
-          LiveBench scores from <a href="https://livebench.ai/" target="_blank" rel="noreferrer">LiveBench</a>.</span>
+        <div>Data from <a href="https://artificialanalysis.ai/" target="_blank" rel="noreferrer">Artificial Analysis</a>.
+          LiveBench scores from <a href="https://livebench.ai/" target="_blank" rel="noreferrer">LiveBench</a>.
+          <span id="data-freshness" hidden>Models scraped <time></time> (UTC) · <span></span></span>
+        </div>
         <nav class="footer-links" aria-label="Credits">
           <span>Lab logos from <a href="https://github.com/lobehub/lobe-icons" target="_blank" rel="noreferrer">LobeHub Icons</a>
             (<a href="https://github.com/lobehub/lobe-icons/blob/master/LICENSE" target="_blank" rel="noreferrer">MIT</a>)
@@ -2715,6 +2718,29 @@ new ResizeObserver(([entry]) => {
 }).observe(els.canvas);
 
 /* ---------- Load ---------- */
+function showDataFreshness(scrapedAt) {
+  if (typeof scrapedAt !== "string") return;
+  const date = new Date(scrapedAt);
+  if (!Number.isFinite(date.getTime()) || scrapedAt !== date.toISOString().replace(".000Z", "Z")) return;
+
+  const freshness = document.getElementById("data-freshness");
+  const time = freshness.querySelector("time");
+  const age = freshness.querySelector("span");
+  const relativeTime = new Intl.RelativeTimeFormat(document.documentElement.lang);
+  time.dateTime = scrapedAt;
+  time.textContent = scrapedAt;
+  function updateAge() {
+    const minutes = Math.floor((Date.now() - date.getTime()) / 60_000);
+    if (minutes < 1) age.textContent = "just now";
+    else if (minutes < 60) age.textContent = relativeTime.format(-minutes, "minute");
+    else if (minutes < 1440) age.textContent = relativeTime.format(-Math.floor(minutes / 60), "hour");
+    else age.textContent = relativeTime.format(-Math.floor(minutes / 1440), "day");
+  }
+  updateAge();
+  freshness.hidden = false;
+  setInterval(updateAge, 60_000);
+}
+
 document.getElementById("brand").href = location.pathname;
 renderHeader();
 renderToolbar();
@@ -2727,6 +2753,7 @@ fetch("models.json")
     Object.assign(state, decodeUrl(location.search, known));
     // The address bar keeps the link as typed until the user changes something.
     update(false);
+    showDataFreshness(models[0]?.scraped_at);
   })
   .catch((err) => {
     els.empty.hidden = false;

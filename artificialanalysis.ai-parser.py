@@ -747,6 +747,11 @@ def main():
     else:
         output = models_with_price
 
+    if not args.file and not args.models_file:
+        scraped_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+        for model in output:
+            model["scraped_at"] = scraped_at
+
     indent = 2 if args.pretty else None
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=indent, ensure_ascii=False)
