@@ -21,16 +21,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 110.714342330014,
-    "time_to_first_token_ms": 218625.8,
-    "e2e_response_time_s": 223.14,
+    "output_tokens_per_second": 110.339312258353,
+    "time_to_first_token_ms": 223496.1,
+    "e2e_response_time_s": 228.03,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.2 (xhigh)",
@@ -54,16 +55,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.928520745448,
-    "time_to_first_token_ms": 57215.1,
-    "e2e_response_time_s": 61.76,
+    "output_tokens_per_second": 109.839148562851,
+    "time_to_first_token_ms": 61179.4,
+    "e2e_response_time_s": 65.73,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Astra (max)",
@@ -87,16 +89,17 @@
     "price_1m_cache_hit": 0.4,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 39.8539815672004,
-    "time_to_first_token_ms": 207046.9,
-    "e2e_response_time_s": 219.59,
+    "output_tokens_per_second": 39.850296895174,
+    "time_to_first_token_ms": 210859.0,
+    "e2e_response_time_s": 223.41,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.2 (high)",
@@ -120,16 +123,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.187386395904,
-    "time_to_first_token_ms": 23383.6,
-    "e2e_response_time_s": 27.96,
+    "output_tokens_per_second": 108.675123247024,
+    "time_to_first_token_ms": 24284.6,
+    "e2e_response_time_s": 28.89,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Astra (xhigh)",
@@ -153,16 +157,17 @@
     "price_1m_cache_hit": 0.4,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 38.5310301282007,
-    "time_to_first_token_ms": 56883.5,
-    "e2e_response_time_s": 69.86,
+    "output_tokens_per_second": 38.233750814764,
+    "time_to_first_token_ms": 61791.4,
+    "e2e_response_time_s": 74.87,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Neon (xhigh)",
@@ -186,16 +191,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 6.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 97.2620493305113,
-    "time_to_first_token_ms": 60516.3,
-    "e2e_response_time_s": 65.66,
+    "output_tokens_per_second": 91.2989383531459,
+    "time_to_first_token_ms": 59658.7,
+    "e2e_response_time_s": 65.14,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Astra (high)",
@@ -219,16 +225,17 @@
     "price_1m_cache_hit": 0.4,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 39.0443616321587,
-    "time_to_first_token_ms": 20906.4,
-    "e2e_response_time_s": 33.71,
+    "output_tokens_per_second": 38.262906760515,
+    "time_to_first_token_ms": 25604.5,
+    "e2e_response_time_s": 38.67,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Carbon (high)",
@@ -252,16 +259,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 55.4766237111424,
-    "time_to_first_token_ms": 78194.7,
-    "e2e_response_time_s": 87.21,
+    "output_tokens_per_second": 57.7128603182084,
+    "time_to_first_token_ms": 77765.1,
+    "e2e_response_time_s": 86.43,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Neon (high)",
@@ -285,16 +293,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 6.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 99.8462972006683,
-    "time_to_first_token_ms": 32301.7,
-    "e2e_response_time_s": 37.31,
+    "output_tokens_per_second": 99.2579872791505,
+    "time_to_first_token_ms": 33578.2,
+    "e2e_response_time_s": 38.62,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5.5 (max)",
@@ -318,9 +327,9 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 116.302689708518,
-    "time_to_first_token_ms": 315009.4,
-    "e2e_response_time_s": 319.31,
+    "output_tokens_per_second": 116.39705772508,
+    "time_to_first_token_ms": 311984.6,
+    "e2e_response_time_s": 316.28,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -335,7 +344,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -349,7 +358,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Carbon (medium)",
@@ -373,16 +383,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 60.5237347807134,
-    "time_to_first_token_ms": 33406.6,
-    "e2e_response_time_s": 41.67,
+    "output_tokens_per_second": 59.1648197526055,
+    "time_to_first_token_ms": 33249.2,
+    "e2e_response_time_s": 41.7,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5.5 (xhigh)",
@@ -406,9 +417,9 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 111.780253796748,
-    "time_to_first_token_ms": 68835.4,
-    "e2e_response_time_s": 73.31,
+    "output_tokens_per_second": 111.637511684198,
+    "time_to_first_token_ms": 72443.7,
+    "e2e_response_time_s": 76.92,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -423,7 +434,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "xhigh",
       "model_revision": null,
       "agent": null,
@@ -437,7 +448,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Sol (max)",
@@ -461,16 +473,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 61.9637068358348,
-    "time_to_first_token_ms": 114049.7,
-    "e2e_response_time_s": 122.12,
+    "output_tokens_per_second": 60.5454184201274,
+    "time_to_first_token_ms": 119124.6,
+    "e2e_response_time_s": 127.38,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Astra (medium)",
@@ -494,16 +507,17 @@
     "price_1m_cache_hit": 0.4,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 40.1663432714556,
-    "time_to_first_token_ms": 4552.7,
-    "e2e_response_time_s": 17.0,
+    "output_tokens_per_second": 39.8983238558336,
+    "time_to_first_token_ms": 4509.1,
+    "e2e_response_time_s": 17.04,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Astra (max)",
@@ -544,7 +558,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -558,7 +572,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.2 (medium)",
@@ -582,16 +597,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 108.395073767098,
-    "time_to_first_token_ms": 10491.0,
-    "e2e_response_time_s": 15.1,
+    "output_tokens_per_second": 108.076037036138,
+    "time_to_first_token_ms": 11056.3,
+    "e2e_response_time_s": 15.68,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Sol (xhigh)",
@@ -615,16 +631,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 62.717878397695,
-    "time_to_first_token_ms": 44256.8,
-    "e2e_response_time_s": 52.23,
+    "output_tokens_per_second": 62.1615556436794,
+    "time_to_first_token_ms": 46735.8,
+    "e2e_response_time_s": 54.78,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Astra (xhigh)",
@@ -657,7 +674,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Neon (medium)",
@@ -681,16 +699,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 6.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 104.472800915451,
-    "time_to_first_token_ms": 24544.9,
-    "e2e_response_time_s": 29.33,
+    "output_tokens_per_second": 102.823120117294,
+    "time_to_first_token_ms": 24994.9,
+    "e2e_response_time_s": 29.86,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Astra (high)",
@@ -723,7 +742,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Sol (high)",
@@ -747,16 +767,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 61.3972329451582,
-    "time_to_first_token_ms": 13218.2,
-    "e2e_response_time_s": 21.36,
+    "output_tokens_per_second": 60.6908002875968,
+    "time_to_first_token_ms": 14366.0,
+    "e2e_response_time_s": 22.6,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5.5 (max)",
@@ -780,9 +801,9 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 141.56044205703,
-    "time_to_first_token_ms": 254879.1,
-    "e2e_response_time_s": 258.41,
+    "output_tokens_per_second": 141.613646744647,
+    "time_to_first_token_ms": 256055.9,
+    "e2e_response_time_s": 259.59,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -797,7 +818,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -811,7 +832,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Sol (max)",
@@ -844,7 +866,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Carbon (low)",
@@ -868,16 +891,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 58.220705484618,
-    "time_to_first_token_ms": 8489.0,
-    "e2e_response_time_s": 17.08,
+    "output_tokens_per_second": 57.7299122716951,
+    "time_to_first_token_ms": 7833.3,
+    "e2e_response_time_s": 16.49,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Hydrogen (xhigh)",
@@ -901,16 +925,17 @@
     "price_1m_cache_hit": 0.075,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 168.944518329658,
-    "time_to_first_token_ms": 43422.7,
-    "e2e_response_time_s": 46.38,
+    "output_tokens_per_second": 170.563719777457,
+    "time_to_first_token_ms": 44256.2,
+    "e2e_response_time_s": 47.19,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.2 (low)",
@@ -934,16 +959,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.48589086586,
-    "time_to_first_token_ms": 7858.0,
-    "e2e_response_time_s": 12.42,
+    "output_tokens_per_second": 109.043301296101,
+    "time_to_first_token_ms": 8291.9,
+    "e2e_response_time_s": 12.88,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Sol (medium)",
@@ -967,16 +993,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 62.85596363644,
-    "time_to_first_token_ms": 3381.6,
-    "e2e_response_time_s": 11.34,
+    "output_tokens_per_second": 61.9504206523873,
+    "time_to_first_token_ms": 3367.9,
+    "e2e_response_time_s": 11.44,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Sol (xhigh)",
@@ -1009,7 +1036,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5.5 (high)",
@@ -1033,16 +1061,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.747058925959,
-    "time_to_first_token_ms": 20751.9,
-    "e2e_response_time_s": 25.31,
+    "output_tokens_per_second": 109.440384054657,
+    "time_to_first_token_ms": 25242.5,
+    "e2e_response_time_s": 29.81,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Astra (medium)",
@@ -1075,7 +1104,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (max)",
@@ -1099,16 +1129,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 60.8027368805667,
-    "time_to_first_token_ms": 206605.9,
-    "e2e_response_time_s": 214.83,
+    "output_tokens_per_second": 60.1087588345081,
+    "time_to_first_token_ms": 208472.3,
+    "e2e_response_time_s": 216.79,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Hydrogen (high)",
@@ -1132,16 +1163,17 @@
     "price_1m_cache_hit": 0.075,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 164.519385585484,
-    "time_to_first_token_ms": 16727.4,
-    "e2e_response_time_s": 19.77,
+    "output_tokens_per_second": 164.786119499172,
+    "time_to_first_token_ms": 17033.4,
+    "e2e_response_time_s": 20.07,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Argon (high) (Vertex)",
@@ -1165,16 +1197,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 70.8444166360432,
-    "time_to_first_token_ms": 44211.5,
-    "e2e_response_time_s": 51.27,
+    "output_tokens_per_second": 69.2946494764651,
+    "time_to_first_token_ms": 45631.4,
+    "e2e_response_time_s": 52.85,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Sol (high)",
@@ -1207,7 +1240,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.1 (xhigh)",
@@ -1240,7 +1274,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5.5 (xhigh)",
@@ -1264,9 +1299,9 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 139.661905073104,
-    "time_to_first_token_ms": 26923.7,
-    "e2e_response_time_s": 30.5,
+    "output_tokens_per_second": 139.16791590013,
+    "time_to_first_token_ms": 27421.6,
+    "e2e_response_time_s": 31.01,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -1281,7 +1316,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "xhigh",
       "model_revision": null,
       "agent": null,
@@ -1295,7 +1330,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.1 (max)",
@@ -1328,7 +1364,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5.5 (medium)",
@@ -1352,16 +1389,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 112.00795762909,
-    "time_to_first_token_ms": 14003.5,
-    "e2e_response_time_s": 18.47,
+    "output_tokens_per_second": 111.769092511146,
+    "time_to_first_token_ms": 15422.8,
+    "e2e_response_time_s": 19.9,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Argon (medium) (Vertex)",
@@ -1385,16 +1423,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 64.1262637012157,
-    "time_to_first_token_ms": 11059.8,
-    "e2e_response_time_s": 18.86,
+    "output_tokens_per_second": 61.6262277827853,
+    "time_to_first_token_ms": 11112.8,
+    "e2e_response_time_s": 19.23,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.1 (high)",
@@ -1427,7 +1466,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M4",
@@ -1451,16 +1491,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 1.375,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 149.332416866942,
-    "time_to_first_token_ms": 1187.9,
-    "e2e_response_time_s": 59.17,
+    "output_tokens_per_second": 139.702811516356,
+    "time_to_first_token_ms": 1209.9,
+    "e2e_response_time_s": 72.11,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K3.1 Pro",
@@ -1484,16 +1525,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 32.0886386563409,
-    "time_to_first_token_ms": 4733.7,
-    "e2e_response_time_s": 174.79,
+    "output_tokens_per_second": 32.5877509670214,
+    "time_to_first_token_ms": 4796.1,
+    "e2e_response_time_s": 178.49,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Sol (medium)",
@@ -1526,7 +1568,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Astra (low)",
@@ -1550,16 +1593,17 @@
     "price_1m_cache_hit": 0.4,
     "blended_price_3_1": 16.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 38.04232594074,
-    "time_to_first_token_ms": 2998.5,
-    "e2e_response_time_s": 16.14,
+    "output_tokens_per_second": 37.071663980632,
+    "time_to_first_token_ms": 3084.6,
+    "e2e_response_time_s": 16.57,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (xhigh)",
@@ -1583,16 +1627,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 61.005592133878,
-    "time_to_first_token_ms": 35209.5,
-    "e2e_response_time_s": 43.41,
+    "output_tokens_per_second": 60.1174593428296,
+    "time_to_first_token_ms": 37865.8,
+    "e2e_response_time_s": 46.18,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5 (max)",
@@ -1625,7 +1670,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (max)",
@@ -1658,7 +1704,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Neon (low)",
@@ -1682,16 +1729,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 6.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 98.0349356019953,
-    "time_to_first_token_ms": 16780.9,
-    "e2e_response_time_s": 21.88,
+    "output_tokens_per_second": 96.5822911299093,
+    "time_to_first_token_ms": 16435.7,
+    "e2e_response_time_s": 21.61,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Wonder (max)",
@@ -1715,16 +1763,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 83.9732341320361,
-    "time_to_first_token_ms": 28668.1,
-    "e2e_response_time_s": 34.62,
+    "output_tokens_per_second": 83.3410554710647,
+    "time_to_first_token_ms": 29209.8,
+    "e2e_response_time_s": 35.21,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Astra (low)",
@@ -1757,7 +1806,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.1 (medium)",
@@ -1790,7 +1840,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen4 Max",
@@ -1814,16 +1865,17 @@
     "price_1m_cache_hit": 0.075,
     "blended_price_3_1": 2.25,
     "context_window_tokens": 983616,
-    "output_tokens_per_second": 95.22755907476,
-    "time_to_first_token_ms": 3567.6,
-    "e2e_response_time_s": 69.34,
+    "output_tokens_per_second": 94.4215518997269,
+    "time_to_first_token_ms": 3589.1,
+    "e2e_response_time_s": 70.83,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (high)",
@@ -1847,16 +1899,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 58.1207513439952,
-    "time_to_first_token_ms": 12906.9,
-    "e2e_response_time_s": 21.51,
+    "output_tokens_per_second": 57.4973199719099,
+    "time_to_first_token_ms": 12997.6,
+    "e2e_response_time_s": 21.69,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.4 (max)",
@@ -1880,16 +1933,17 @@
     "price_1m_cache_hit": 0.26,
     "blended_price_3_1": 2.15,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 99.6032596952739,
-    "time_to_first_token_ms": 2376.5,
-    "e2e_response_time_s": 42.42,
+    "output_tokens_per_second": 97.3669690002151,
+    "time_to_first_token_ms": 2458.3,
+    "e2e_response_time_s": 43.26,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5.5 (high)",
@@ -1913,16 +1967,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 139.140996067589,
-    "time_to_first_token_ms": 9242.3,
-    "e2e_response_time_s": 12.84,
+    "output_tokens_per_second": 138.502751195705,
+    "time_to_first_token_ms": 9158.8,
+    "e2e_response_time_s": 12.77,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Hydrogen (medium)",
@@ -1946,16 +2001,17 @@
     "price_1m_cache_hit": 0.075,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 172.367675310928,
-    "time_to_first_token_ms": 11138.4,
-    "e2e_response_time_s": 14.04,
+    "output_tokens_per_second": 172.305452081741,
+    "time_to_first_token_ms": 11002.3,
+    "e2e_response_time_s": 13.9,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.2 Sol (low)",
@@ -1979,16 +2035,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 59.713924559874,
-    "time_to_first_token_ms": 1910.1,
-    "e2e_response_time_s": 10.28,
+    "output_tokens_per_second": 58.7152877060851,
+    "time_to_first_token_ms": 1899.6,
+    "e2e_response_time_s": 10.42,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Wonder (high)",
@@ -2012,16 +2069,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 85.4756087198033,
-    "time_to_first_token_ms": 14050.3,
-    "e2e_response_time_s": 19.9,
+    "output_tokens_per_second": 84.4229252813369,
+    "time_to_first_token_ms": 14319.6,
+    "e2e_response_time_s": 20.24,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Step 5",
@@ -2045,16 +2103,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 1.425,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 114.98430313637,
-    "time_to_first_token_ms": 2005.8,
-    "e2e_response_time_s": 31.94,
+    "output_tokens_per_second": 115.821052178921,
+    "time_to_first_token_ms": 1988.9,
+    "e2e_response_time_s": 32.43,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5.1 (low)",
@@ -2087,7 +2146,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (medium)",
@@ -2111,16 +2171,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 61.0522624549023,
-    "time_to_first_token_ms": 5244.6,
-    "e2e_response_time_s": 13.43,
+    "output_tokens_per_second": 60.2767428206676,
+    "time_to_first_token_ms": 5195.4,
+    "e2e_response_time_s": 13.49,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Amazon Ergo",
@@ -2144,16 +2205,17 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 1.5,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 337.344747441,
-    "time_to_first_token_ms": 15848.1,
-    "e2e_response_time_s": 17.33,
+    "output_tokens_per_second": 336.439429241031,
+    "time_to_first_token_ms": 15992.5,
+    "e2e_response_time_s": 17.48,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Spark 1.3 (max)",
@@ -2186,7 +2248,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Haiku 5.5 (max)",
@@ -2210,9 +2273,9 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 253.679579130186,
-    "time_to_first_token_ms": 182889.0,
-    "e2e_response_time_s": 184.86,
+    "output_tokens_per_second": 254.058560811567,
+    "time_to_first_token_ms": 181160.7,
+    "e2e_response_time_s": 183.13,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -2227,7 +2290,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -2241,7 +2304,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Ember (max)",
@@ -2265,16 +2329,51 @@
     "price_1m_cache_hit": 0.004,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 342.587030858311,
-    "time_to_first_token_ms": 7353.9,
-    "e2e_response_time_s": 8.81,
+    "output_tokens_per_second": 336.011673986125,
+    "time_to_first_token_ms": 7724.1,
+    "e2e_response_time_s": 9.21,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
+  },
+  {
+    "name": "GLM-5.4 (high)",
+    "creator": "Z AI",
+    "provider": "Zai",
+    "slug": "glm-5-4-high",
+    "family": "glm-5-4",
+    "family_name": "GLM-5.4",
+    "lab": "zai",
+    "lab_name": "Z AI",
+    "released": "2026-12-02",
+    "effort": "high",
+    "effort_order": 40,
+    "intelligence_index": 35.8564967801431,
+    "coding_index": null,
+    "math_index": null,
+    "terminalbench_v4_0": null,
+    "cost_per_task": 3.3018272707974075,
+    "price_1m_input_tokens": 1.4,
+    "price_1m_output_tokens": 4.4,
+    "price_1m_cache_hit": 0.26,
+    "blended_price_3_1": 2.15,
+    "context_window_tokens": 1000000,
+    "output_tokens_per_second": 85.1195812813109,
+    "time_to_first_token_ms": 3427.3,
+    "e2e_response_time_s": 23.42,
+    "e2e_response_time_estimated": true,
+    "reasoning": true,
+    "open_weights": false,
+    "deprecated": false,
+    "livebench_coding": null,
+    "livebench_agentic_coding": null,
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.7 (xhigh)",
@@ -2298,9 +2397,9 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 500000,
-    "output_tokens_per_second": 85.5387729669002,
-    "time_to_first_token_ms": 50613.8,
-    "e2e_response_time_s": 56.46,
+    "output_tokens_per_second": 85.792481316458,
+    "time_to_first_token_ms": 49915.9,
+    "e2e_response_time_s": 55.74,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -2315,7 +2414,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "xhigh",
       "model_revision": null,
       "agent": null,
@@ -2329,7 +2428,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.7 (high)",
@@ -2353,16 +2453,17 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 500000,
-    "output_tokens_per_second": 86.3500518997581,
-    "time_to_first_token_ms": 35718.9,
-    "e2e_response_time_s": 41.51,
+    "output_tokens_per_second": 88.1272431444739,
+    "time_to_first_token_ms": 34580.7,
+    "e2e_response_time_s": 40.25,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Sol (low)",
@@ -2395,7 +2496,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5.5 (low)",
@@ -2419,16 +2521,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 8.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.08515389409,
-    "time_to_first_token_ms": 5365.3,
-    "e2e_response_time_s": 9.95,
+    "output_tokens_per_second": 109.169069148575,
+    "time_to_first_token_ms": 5633.5,
+    "e2e_response_time_s": 10.21,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Haiku 5.5 (xhigh)",
@@ -2452,9 +2555,9 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 238.195127518134,
-    "time_to_first_token_ms": 46416.4,
-    "e2e_response_time_s": 48.52,
+    "output_tokens_per_second": 237.557459663215,
+    "time_to_first_token_ms": 45831.0,
+    "e2e_response_time_s": 47.94,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -2469,7 +2572,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "xhigh",
       "model_revision": null,
       "agent": null,
@@ -2483,7 +2586,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Tencent Hy4",
@@ -2507,16 +2611,17 @@
     "price_1m_cache_hit": 0.042,
     "blended_price_3_1": 1.25075,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 97.222873187642,
-    "time_to_first_token_ms": 2712.3,
-    "e2e_response_time_s": 104.43,
+    "output_tokens_per_second": 98.00476258217,
+    "time_to_first_token_ms": 2698.6,
+    "e2e_response_time_s": 107.86,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Ember (xhigh)",
@@ -2540,16 +2645,17 @@
     "price_1m_cache_hit": 0.004,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 329.485657903475,
-    "time_to_first_token_ms": 5428.2,
-    "e2e_response_time_s": 6.95,
+    "output_tokens_per_second": 325.867237009592,
+    "time_to_first_token_ms": 5688.2,
+    "e2e_response_time_s": 7.22,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 Max (0902)",
@@ -2582,7 +2688,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4.1 Flash 1017 (max)",
@@ -2615,7 +2722,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (max)",
@@ -2656,7 +2764,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -2670,7 +2778,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.3 (max)",
@@ -2703,7 +2812,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "ERNIE 5.5 Flash Preview",
@@ -2727,16 +2837,17 @@
     "price_1m_cache_hit": 0.028,
     "blended_price_3_1": 0.4925,
     "context_window_tokens": 1024000,
-    "output_tokens_per_second": 164.187559086157,
-    "time_to_first_token_ms": 7073.7,
-    "e2e_response_time_s": 16.71,
+    "output_tokens_per_second": 164.512537023039,
+    "time_to_first_token_ms": 6698.7,
+    "e2e_response_time_s": 16.34,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.7 (low)",
@@ -2760,16 +2871,17 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 500000,
-    "output_tokens_per_second": 83.9064202167887,
-    "time_to_first_token_ms": 9941.5,
-    "e2e_response_time_s": 15.9,
+    "output_tokens_per_second": 83.7115365941332,
+    "time_to_first_token_ms": 9730.5,
+    "e2e_response_time_s": 15.7,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.6 (xhigh)",
@@ -2802,7 +2914,42 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
+  },
+  {
+    "name": "GLM-5.4 (low)",
+    "creator": "Z AI",
+    "provider": "Zai",
+    "slug": "glm-5-4-low",
+    "family": "glm-5-4",
+    "family_name": "GLM-5.4",
+    "lab": "zai",
+    "lab_name": "Z AI",
+    "released": "2026-12-02",
+    "effort": "low",
+    "effort_order": 20,
+    "intelligence_index": 31.0190071134168,
+    "coding_index": null,
+    "math_index": null,
+    "terminalbench_v4_0": null,
+    "cost_per_task": 2.7139273198303657,
+    "price_1m_input_tokens": 1.4,
+    "price_1m_output_tokens": 4.4,
+    "price_1m_cache_hit": 0.26,
+    "blended_price_3_1": 2.15,
+    "context_window_tokens": 1000000,
+    "output_tokens_per_second": 73.4374683745867,
+    "time_to_first_token_ms": 3319.8,
+    "e2e_response_time_s": 12.52,
+    "e2e_response_time_estimated": true,
+    "reasoning": true,
+    "open_weights": false,
+    "deprecated": false,
+    "livebench_coding": null,
+    "livebench_agentic_coding": null,
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5.5 (medium)",
@@ -2826,16 +2973,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 136.745851105637,
-    "time_to_first_token_ms": 4371.4,
-    "e2e_response_time_s": 8.03,
+    "output_tokens_per_second": 136.52447552763,
+    "time_to_first_token_ms": 4497.7,
+    "e2e_response_time_s": 8.16,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.8 Flash (high) AI Studio",
@@ -2876,7 +3024,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "high",
       "model_revision": null,
       "agent": null,
@@ -2890,7 +3038,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling 2 Small",
@@ -2914,16 +3063,17 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.475,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 117.230819608781,
-    "time_to_first_token_ms": 988.4,
-    "e2e_response_time_s": 42.14,
+    "output_tokens_per_second": 116.463255067614,
+    "time_to_first_token_ms": 988.3,
+    "e2e_response_time_s": 45.32,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (non-reasoning)",
@@ -2947,16 +3097,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 60.9217037754954,
-    "time_to_first_token_ms": 2153.3,
-    "e2e_response_time_s": 10.36,
+    "output_tokens_per_second": 60.2560872454584,
+    "time_to_first_token_ms": 2147.5,
+    "e2e_response_time_s": 10.45,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.8 Flash (medium) AI Studio",
@@ -2989,7 +3140,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Haiku 5.5 (high)",
@@ -3013,16 +3165,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 226.727073776842,
-    "time_to_first_token_ms": 18758.8,
-    "e2e_response_time_s": 20.96,
+    "output_tokens_per_second": 226.231479319158,
+    "time_to_first_token_ms": 19168.5,
+    "e2e_response_time_s": 21.38,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2.6-Pro",
@@ -3046,16 +3199,17 @@
     "price_1m_cache_hit": 0.0036,
     "blended_price_3_1": 0.54375,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 56.9323026834274,
-    "time_to_first_token_ms": 4139.9,
-    "e2e_response_time_s": 49.92,
+    "output_tokens_per_second": 55.3045928775287,
+    "time_to_first_token_ms": 4092.4,
+    "e2e_response_time_s": 56.47,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ling 3.1 Flash 1019",
@@ -3088,7 +3242,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6.1 Terra (low)",
@@ -3112,16 +3267,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 58.5839605856228,
-    "time_to_first_token_ms": 2868.0,
-    "e2e_response_time_s": 11.4,
+    "output_tokens_per_second": 57.4782079064355,
+    "time_to_first_token_ms": 2916.2,
+    "e2e_response_time_s": 11.62,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M3.1-Flash",
@@ -3145,16 +3301,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.26249999999999996,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 146.994451496262,
-    "time_to_first_token_ms": 1452.0,
-    "e2e_response_time_s": 51.89,
+    "output_tokens_per_second": 142.306340939421,
+    "time_to_first_token_ms": 1482.4,
+    "e2e_response_time_s": 53.38,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4.1 Flash 1017 (high)",
@@ -3187,7 +3344,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Step 5 Preview",
@@ -3220,7 +3378,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8-Flash-Next",
@@ -3244,16 +3403,17 @@
     "price_1m_cache_hit": 0.016,
     "blended_price_3_1": 0.22999999999999998,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 96.6814985918012,
-    "time_to_first_token_ms": 2962.3,
-    "e2e_response_time_s": 54.56,
+    "output_tokens_per_second": 97.2091932521497,
+    "time_to_first_token_ms": 2855.7,
+    "e2e_response_time_s": 54.26,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (max)",
@@ -3277,9 +3437,9 @@
     "price_1m_cache_hit": 0.005,
     "blended_price_3_1": 0.1,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 154.084363367287,
-    "time_to_first_token_ms": 45937.0,
-    "e2e_response_time_s": 49.18,
+    "output_tokens_per_second": 153.985559226353,
+    "time_to_first_token_ms": 47039.3,
+    "e2e_response_time_s": 50.29,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
@@ -3294,7 +3454,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -3308,7 +3468,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.3-Flash (max)",
@@ -3332,16 +3493,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.11875,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 57.5419854669344,
-    "time_to_first_token_ms": 1942.0,
-    "e2e_response_time_s": 81.08,
+    "output_tokens_per_second": 57.0422692468519,
+    "time_to_first_token_ms": 1989.4,
+    "e2e_response_time_s": 81.73,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 4 Hydrogen (low)",
@@ -3365,16 +3527,17 @@
     "price_1m_cache_hit": 0.075,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 155.447311972256,
-    "time_to_first_token_ms": 6520.8,
-    "e2e_response_time_s": 9.74,
+    "output_tokens_per_second": 153.882225042033,
+    "time_to_first_token_ms": 6325.3,
+    "e2e_response_time_s": 9.57,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2.6-Flash",
@@ -3398,16 +3561,17 @@
     "price_1m_cache_hit": 0.0028,
     "blended_price_3_1": 0.17500000000000002,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 36.1902355070633,
-    "time_to_first_token_ms": 3872.8,
-    "e2e_response_time_s": 35.96,
+    "output_tokens_per_second": 35.4254974123889,
+    "time_to_first_token_ms": 4215.4,
+    "e2e_response_time_s": 46.28,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large 4 (high)",
@@ -3431,9 +3595,9 @@
     "price_1m_cache_hit": 0.07,
     "blended_price_3_1": 1.0499999999999998,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 107.500065953542,
-    "time_to_first_token_ms": 3547.6,
-    "e2e_response_time_s": 44.37,
+    "output_tokens_per_second": 108.542177780614,
+    "time_to_first_token_ms": 3473.7,
+    "e2e_response_time_s": 43.32,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
@@ -3448,7 +3612,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "high",
       "model_revision": null,
       "agent": null,
@@ -3462,7 +3626,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5.5 (low)",
@@ -3486,16 +3651,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 4.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 139.482816584874,
-    "time_to_first_token_ms": 2489.9,
-    "e2e_response_time_s": 6.07,
+    "output_tokens_per_second": 138.915182381423,
+    "time_to_first_token_ms": 2422.1,
+    "e2e_response_time_s": 6.02,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large 4 Preview",
@@ -3528,7 +3694,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Spark Open (xhigh)",
@@ -3552,16 +3719,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 2.0,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 208.685921910387,
-    "time_to_first_token_ms": 1113.5,
-    "e2e_response_time_s": 11.63,
+    "output_tokens_per_second": 202.527243349466,
+    "time_to_first_token_ms": 1090.5,
+    "e2e_response_time_s": 12.05,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen4 35B A3B (xhigh)",
@@ -3585,16 +3753,17 @@
     "price_1m_cache_hit": 0.003,
     "blended_price_3_1": 0.135,
     "context_window_tokens": 983616,
-    "output_tokens_per_second": 230.720022186342,
-    "time_to_first_token_ms": 2662.0,
-    "e2e_response_time_s": 21.09,
+    "output_tokens_per_second": 219.915618720041,
+    "time_to_first_token_ms": 2649.9,
+    "e2e_response_time_s": 24.24,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Haiku 5.5 (medium)",
@@ -3618,16 +3787,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 218.009488326997,
-    "time_to_first_token_ms": 9447.7,
-    "e2e_response_time_s": 11.74,
+    "output_tokens_per_second": 217.614880059204,
+    "time_to_first_token_ms": 9408.4,
+    "e2e_response_time_s": 11.71,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Tencent Hy4 Flash",
@@ -3651,16 +3821,17 @@
     "price_1m_cache_hit": 0.003,
     "blended_price_3_1": 0.12275000000000001,
     "context_window_tokens": 524288,
-    "output_tokens_per_second": 153.466973513407,
-    "time_to_first_token_ms": 4075.1,
-    "e2e_response_time_s": 29.97,
+    "output_tokens_per_second": 152.889460874213,
+    "time_to_first_token_ms": 4071.8,
+    "e2e_response_time_s": 30.83,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Agnes 2.5 Pro Theta",
@@ -3684,16 +3855,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.15000000000000002,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 163.446941432837,
-    "time_to_first_token_ms": 3215.3,
-    "e2e_response_time_s": 12.73,
+    "output_tokens_per_second": 163.890609500117,
+    "time_to_first_token_ms": 3232.7,
+    "e2e_response_time_s": 12.75,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (max)",
@@ -3734,7 +3906,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -3748,7 +3920,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (xhigh)",
@@ -3772,16 +3945,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 144.742866982526,
-    "time_to_first_token_ms": 11388.9,
-    "e2e_response_time_s": 14.84,
+    "output_tokens_per_second": 144.427541262155,
+    "time_to_first_token_ms": 11996.5,
+    "e2e_response_time_s": 15.46,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.3 (low)",
@@ -3814,7 +3988,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Quasar 1.2 358B (max)",
@@ -3838,16 +4013,17 @@
     "price_1m_cache_hit": 0.006,
     "blended_price_3_1": 0.165,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 125.367912468154,
-    "time_to_first_token_ms": 3836.8,
-    "e2e_response_time_s": 40.53,
+    "output_tokens_per_second": 127.162594111901,
+    "time_to_first_token_ms": 3744.4,
+    "e2e_response_time_s": 42.64,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large 4 (medium)",
@@ -3871,16 +4047,17 @@
     "price_1m_cache_hit": 0.07,
     "blended_price_3_1": 1.0499999999999998,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 108.880890052788,
-    "time_to_first_token_ms": 3540.4,
-    "e2e_response_time_s": 22.36,
+    "output_tokens_per_second": 107.50083227248,
+    "time_to_first_token_ms": 3391.8,
+    "e2e_response_time_s": 23.31,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro 0813 (max)",
@@ -3913,7 +4090,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.8 Flash (low) AI Studio",
@@ -3946,7 +4124,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (high)",
@@ -3970,16 +4149,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 140.864020096537,
-    "time_to_first_token_ms": 7542.4,
-    "e2e_response_time_s": 11.09,
+    "output_tokens_per_second": 140.168839874835,
+    "time_to_first_token_ms": 7919.7,
+    "e2e_response_time_s": 11.49,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro 0813 (high)",
@@ -4012,7 +4192,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling 2 Mini",
@@ -4036,16 +4217,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.2375,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 177.051322639314,
-    "time_to_first_token_ms": 1933.7,
-    "e2e_response_time_s": 32.64,
+    "output_tokens_per_second": 175.372082628455,
+    "time_to_first_token_ms": 1935.2,
+    "e2e_response_time_s": 39.23,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 27B (xhigh)",
@@ -4078,7 +4260,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M3",
@@ -4111,7 +4294,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Haiku 5.5 (low)",
@@ -4135,16 +4319,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 220.372912870324,
-    "time_to_first_token_ms": 6798.4,
-    "e2e_response_time_s": 9.07,
+    "output_tokens_per_second": 219.289429606751,
+    "time_to_first_token_ms": 6592.1,
+    "e2e_response_time_s": 8.87,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
@@ -4177,7 +4362,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (medium)",
@@ -4201,16 +4387,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 135.466400193926,
-    "time_to_first_token_ms": 4005.7,
-    "e2e_response_time_s": 7.7,
+    "output_tokens_per_second": 135.333898578373,
+    "time_to_first_token_ms": 3972.8,
+    "e2e_response_time_s": 7.67,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Beam 1.0",
@@ -4234,16 +4421,17 @@
     "price_1m_cache_hit": 0.04,
     "blended_price_3_1": 0.475,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 369.052625293963,
-    "time_to_first_token_ms": 675.6,
-    "e2e_response_time_s": 6.19,
+    "output_tokens_per_second": 367.103323537826,
+    "time_to_first_token_ms": 680.1,
+    "e2e_response_time_s": 6.28,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 27B (medium)",
@@ -4276,7 +4464,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K3 (low)",
@@ -4309,7 +4498,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 27B (low)",
@@ -4342,7 +4532,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Solar Pro 4",
@@ -4366,16 +4557,17 @@
     "price_1m_cache_hit": 0.06,
     "blended_price_3_1": 0.5249999999999999,
     "context_window_tokens": 512000,
-    "output_tokens_per_second": 130.06375909118,
-    "time_to_first_token_ms": 2500.1,
-    "e2e_response_time_s": 34.37,
+    "output_tokens_per_second": 132.143366067339,
+    "time_to_first_token_ms": 2519.7,
+    "e2e_response_time_s": 34.0,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Apodex 1.1",
@@ -4399,16 +4591,17 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.975,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 141.74690399163,
-    "time_to_first_token_ms": 1977.9,
-    "e2e_response_time_s": 22.29,
+    "output_tokens_per_second": 142.266426393434,
+    "time_to_first_token_ms": 1996.2,
+    "e2e_response_time_s": 22.57,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3.5 Super VL",
@@ -4432,16 +4625,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.2375,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 326.388399623903,
-    "time_to_first_token_ms": 891.6,
-    "e2e_response_time_s": 10.58,
+    "output_tokens_per_second": 337.667117764009,
+    "time_to_first_token_ms": 891.4,
+    "e2e_response_time_s": 10.27,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling Small",
@@ -4474,7 +4668,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro 0813 (non-reasoning)",
@@ -4498,7 +4693,7 @@
     "price_1m_cache_hit": 0.044,
     "blended_price_3_1": 1.98,
     "context_window_tokens": 1048576,
-    "output_tokens_per_second": 90.9181354056329,
+    "output_tokens_per_second": 90.9181354056328,
     "time_to_first_token_ms": 1588.4,
     "e2e_response_time_s": 7.09,
     "e2e_response_time_estimated": true,
@@ -4507,7 +4702,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling (xhigh)",
@@ -4531,16 +4727,17 @@
     "price_1m_cache_hit": 0.17,
     "blended_price_3_1": 1.7625,
     "context_window_tokens": 65536,
-    "output_tokens_per_second": 88.2845265215424,
-    "time_to_first_token_ms": 1925.3,
-    "e2e_response_time_s": 22.96,
+    "output_tokens_per_second": 90.5839972147492,
+    "time_to_first_token_ms": 1875.2,
+    "e2e_response_time_s": 22.56,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3 Ultra",
@@ -4564,16 +4761,17 @@
     "price_1m_cache_hit": 0.1,
     "blended_price_3_1": 0.925,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 178.562725508251,
-    "time_to_first_token_ms": 1163.4,
-    "e2e_response_time_s": 6.73,
+    "output_tokens_per_second": 178.5938843047055,
+    "time_to_first_token_ms": 1170.5,
+    "e2e_response_time_s": 6.81,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.5 Flash-Lite AI Studio",
@@ -4597,8 +4795,8 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 339.608989658364,
-    "time_to_first_token_ms": 5009.6,
+    "output_tokens_per_second": 339.597935894883,
+    "time_to_first_token_ms": 5010.7,
     "e2e_response_time_s": 6.48,
     "e2e_response_time_estimated": true,
     "reasoning": true,
@@ -4606,7 +4804,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling (high)",
@@ -4630,16 +4829,17 @@
     "price_1m_cache_hit": 0.17,
     "blended_price_3_1": 1.7625,
     "context_window_tokens": 65536,
-    "output_tokens_per_second": 94.1006425793455,
-    "time_to_first_token_ms": 1845.7,
-    "e2e_response_time_s": 16.17,
+    "output_tokens_per_second": 95.06029813332,
+    "time_to_first_token_ms": 1799.1,
+    "e2e_response_time_s": 15.79,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 27B (non-reasoning)",
@@ -4672,7 +4872,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (low)",
@@ -4696,16 +4897,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 127.916163381302,
-    "time_to_first_token_ms": 1843.9,
-    "e2e_response_time_s": 5.75,
+    "output_tokens_per_second": 126.433652674564,
+    "time_to_first_token_ms": 1836.2,
+    "e2e_response_time_s": 5.79,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Inkling Small (high)",
@@ -4738,7 +4940,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Luna (non-reasoning)",
@@ -4762,16 +4965,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 116.061974117233,
-    "time_to_first_token_ms": 1104.3,
-    "e2e_response_time_s": 5.41,
+    "output_tokens_per_second": 115.315776572458,
+    "time_to_first_token_ms": 1104.7,
+    "e2e_response_time_s": 5.44,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.5 Haiku",
@@ -4804,7 +5008,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Glimmer (high)",
@@ -4828,16 +5033,17 @@
     "price_1m_cache_hit": 0.04,
     "blended_price_3_1": 0.5249999999999999,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 97.2622260629747,
+    "output_tokens_per_second": 96.5514517614909,
     "time_to_first_token_ms": 1336.1,
-    "e2e_response_time_s": 25.56,
+    "e2e_response_time_s": 25.6,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.1 Flash-Lite (AI Studio)",
@@ -4870,7 +5076,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "LFM3-1.7B",
@@ -4894,16 +5101,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.11,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 325.540328551647,
-    "time_to_first_token_ms": 516.1,
-    "e2e_response_time_s": 10.0,
+    "output_tokens_per_second": 328.850574546858,
+    "time_to_first_token_ms": 514.9,
+    "e2e_response_time_s": 9.69,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3.5 Lightning",
@@ -4927,16 +5135,17 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.08499999999999999,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 244.51356198311,
-    "time_to_first_token_ms": 811.1,
-    "e2e_response_time_s": 14.31,
+    "output_tokens_per_second": 243.144029919196,
+    "time_to_first_token_ms": 801.3,
+    "e2e_response_time_s": 14.05,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Medium 3.5",
@@ -4960,16 +5169,17 @@
     "price_1m_cache_hit": 0.15,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 139.99280697074,
-    "time_to_first_token_ms": 9256.6,
-    "e2e_response_time_s": 29.93,
+    "output_tokens_per_second": 140.921050255993,
+    "time_to_first_token_ms": 8828.9,
+    "e2e_response_time_s": 29.35,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 4 31B",
@@ -4993,16 +5203,17 @@
     "price_1m_cache_hit": 0.09,
     "blended_price_3_1": 0.16000000000000003,
     "context_window_tokens": 262000,
-    "output_tokens_per_second": 29.670943612027,
-    "time_to_first_token_ms": 943.5,
-    "e2e_response_time_s": 41.23,
+    "output_tokens_per_second": 29.6641385312934,
+    "time_to_first_token_ms": 942.3,
+    "e2e_response_time_s": 41.61,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Small 4",
@@ -5026,16 +5237,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.26249999999999996,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 142.485044027229,
-    "time_to_first_token_ms": 1862.0,
-    "e2e_response_time_s": 14.3,
+    "output_tokens_per_second": 141.489104476028,
+    "time_to_first_token_ms": 1785.9,
+    "e2e_response_time_s": 14.41,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 4 26B A4B",
@@ -5059,16 +5271,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 0.15000000000000002,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 123.70608449342,
-    "time_to_first_token_ms": 905.5,
-    "e2e_response_time_s": 23.1,
+    "output_tokens_per_second": 123.815999285328,
+    "time_to_first_token_ms": 946.6,
+    "e2e_response_time_s": 22.71,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "gpt-oss-120b (high)",
@@ -5092,16 +5305,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.065,
     "context_window_tokens": 131000,
-    "output_tokens_per_second": 211.204795858139,
-    "time_to_first_token_ms": 1132.9,
-    "e2e_response_time_s": 17.6,
+    "output_tokens_per_second": 200.014404993039,
+    "time_to_first_token_ms": 1142.3,
+    "e2e_response_time_s": 17.37,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "LFM3-VL-2B",
@@ -5125,16 +5339,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 330.653351394643,
-    "time_to_first_token_ms": 750.6,
-    "e2e_response_time_s": 7.91,
+    "output_tokens_per_second": 328.035617848809,
+    "time_to_first_token_ms": 735.7,
+    "e2e_response_time_s": 8.09,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.5 Flash (high) AI Studio",
@@ -5167,7 +5382,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2.5-Pro",
@@ -5200,7 +5416,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (low)",
@@ -5233,7 +5450,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mercury 2",
@@ -5266,7 +5484,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 Omni Plus",
@@ -5290,16 +5509,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 1.5,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 61.1285932217601,
-    "time_to_first_token_ms": 3391.8,
-    "e2e_response_time_s": 11.57,
+    "output_tokens_per_second": 62.6151828060429,
+    "time_to_first_token_ms": 3356.4,
+    "e2e_response_time_s": 11.34,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.2 Codex (xhigh)",
@@ -5332,7 +5552,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 122B A10B (non-reasoning)",
@@ -5356,16 +5577,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 1.1,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 110.834768498369,
-    "time_to_first_token_ms": 4443.0,
-    "e2e_response_time_s": 8.95,
+    "output_tokens_per_second": 110.633689441274,
+    "time_to_first_token_ms": 4424.4,
+    "e2e_response_time_s": 8.94,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.5 Flash (minimal) AI Studio",
@@ -5398,7 +5620,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.20 0309",
@@ -5431,7 +5654,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.1 Codex (high)",
@@ -5464,7 +5688,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Spark 1.2 (xhigh)",
@@ -5497,7 +5722,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (low)",
@@ -5530,7 +5756,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 nano (minimal)",
@@ -5563,7 +5790,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Pro (May) (AI Studio)",
@@ -5596,7 +5824,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "o1-preview",
@@ -5629,7 +5858,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.2 Exp (non-reasoning)",
@@ -5662,7 +5892,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (low)",
@@ -5695,7 +5926,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Coder 480B",
@@ -5728,7 +5960,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 3.5 Sonnet (Oct)",
@@ -5761,7 +5994,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.1 Terminus",
@@ -5794,7 +6028,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Omni 30B A3B",
@@ -5818,16 +6053,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.43,
     "context_window_tokens": 65536,
-    "output_tokens_per_second": 73.1826724371307,
-    "time_to_first_token_ms": 1266.5,
-    "e2e_response_time_s": 8.1,
+    "output_tokens_per_second": 73.1995574300511,
+    "time_to_first_token_ms": 1253.4,
+    "e2e_response_time_s": 8.08,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Pro Preview (medium)",
@@ -5851,8 +6087,8 @@
     "price_1m_cache_hit": 0.312,
     "blended_price_3_1": 3.4375,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 100.0237687786,
-    "time_to_first_token_ms": 17020.8,
+    "output_tokens_per_second": 100.098417657195,
+    "time_to_first_token_ms": 17028.5,
     "e2e_response_time_s": 22.02,
     "e2e_response_time_estimated": true,
     "reasoning": true,
@@ -5860,7 +6096,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2.6",
@@ -5893,7 +6130,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek R1 (Jan)",
@@ -5926,7 +6164,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 397B A17B",
@@ -5950,16 +6189,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 1.35,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 55.9166330512678,
-    "time_to_first_token_ms": 2658.2,
-    "e2e_response_time_s": 44.36,
+    "output_tokens_per_second": 55.1945768629489,
+    "time_to_first_token_ms": 2638.2,
+    "e2e_response_time_s": 45.46,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2.6 (non-reasoning)",
@@ -5992,7 +6232,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M2.5",
@@ -6025,7 +6266,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Small 4 (non-reasoning)",
@@ -6049,16 +6291,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.26249999999999996,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 134.261211391048,
-    "time_to_first_token_ms": 2286.9,
-    "e2e_response_time_s": 6.01,
+    "output_tokens_per_second": 133.911427816655,
+    "time_to_first_token_ms": 2162.8,
+    "e2e_response_time_s": 5.9,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5 (xhigh)",
@@ -6091,7 +6334,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (low)",
@@ -6124,7 +6368,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "gpt-oss-20b (low)",
@@ -6148,16 +6393,17 @@
     "price_1m_cache_hit": 0.09,
     "blended_price_3_1": 0.2175,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 156.64553479955,
-    "time_to_first_token_ms": 1157.7,
-    "e2e_response_time_s": 4.5,
+    "output_tokens_per_second": 153.102731471608,
+    "time_to_first_token_ms": 1149.2,
+    "e2e_response_time_s": 4.57,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 27B",
@@ -6190,7 +6436,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "o3",
@@ -6214,16 +6461,17 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 3.5,
     "context_window_tokens": 200000,
-    "output_tokens_per_second": 123.470920371122,
-    "time_to_first_token_ms": 5377.5,
-    "e2e_response_time_s": 9.43,
+    "output_tokens_per_second": 125.111556160629,
+    "time_to_first_token_ms": 5507.7,
+    "e2e_response_time_s": 9.5,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.1",
@@ -6256,7 +6504,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Step 3.5 Flash 2603",
@@ -6289,7 +6538,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large 2 (Jul)",
@@ -6322,7 +6572,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash-Lite (non-reasoning) (AI Studio)",
@@ -6355,7 +6606,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 (xhigh)",
@@ -6388,7 +6640,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 3 Haiku",
@@ -6421,7 +6674,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5 (low)",
@@ -6454,7 +6708,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 9B (non-reasoning) (FP8)",
@@ -6478,8 +6733,8 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.19,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 140.753153598728,
-    "time_to_first_token_ms": 998.4,
+    "output_tokens_per_second": 140.737690245957,
+    "time_to_first_token_ms": 999.5,
     "e2e_response_time_s": 4.55,
     "e2e_response_time_estimated": true,
     "reasoning": false,
@@ -6487,7 +6742,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral 7B",
@@ -6520,7 +6776,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash (Vertex)",
@@ -6544,7 +6801,7 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 315.807133080873,
+    "output_tokens_per_second": 315.807133080874,
     "time_to_first_token_ms": 3894.1,
     "e2e_response_time_s": 5.48,
     "e2e_response_time_estimated": true,
@@ -6553,7 +6810,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 3 4B",
@@ -6586,7 +6844,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 122B A10B",
@@ -6610,16 +6869,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.7150000000000001,
     "context_window_tokens": 262000,
-    "output_tokens_per_second": 119.864477836497,
-    "time_to_first_token_ms": 4445.1,
-    "e2e_response_time_s": 25.12,
+    "output_tokens_per_second": 118.239014363332,
+    "time_to_first_token_ms": 4430.5,
+    "e2e_response_time_s": 25.44,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2.5",
@@ -6652,7 +6912,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3 Nano (non-reasoning) (FP8)",
@@ -6676,16 +6937,17 @@
     "price_1m_cache_hit": 0.03,
     "blended_price_3_1": 0.08750000000000001,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 177.165081710894,
-    "time_to_first_token_ms": 825.4,
-    "e2e_response_time_s": 3.65,
+    "output_tokens_per_second": 176.023454847627,
+    "time_to_first_token_ms": 820.4,
+    "e2e_response_time_s": 3.66,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (max)",
@@ -6718,7 +6980,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 3",
@@ -6751,7 +7014,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Small 3.1",
@@ -6784,7 +7048,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.5",
@@ -6817,7 +7082,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.6 (medium)",
@@ -6850,7 +7116,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Next 80B A3B",
@@ -6874,16 +7141,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.4125,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 111.487175539654,
-    "time_to_first_token_ms": 1144.8,
-    "e2e_response_time_s": 5.63,
+    "output_tokens_per_second": 111.560449036991,
+    "time_to_first_token_ms": 1096.1,
+    "e2e_response_time_s": 5.58,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (medium)",
@@ -6916,7 +7184,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Pro Vertex",
@@ -6949,7 +7218,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M2.1",
@@ -6982,7 +7252,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 mini (high)",
@@ -7015,7 +7286,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 3 27B",
@@ -7048,7 +7320,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.7-Flash",
@@ -7081,7 +7354,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Phi-4 Multimodal",
@@ -7105,16 +7379,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.14,
     "context_window_tokens": 4096,
-    "output_tokens_per_second": 21.1366267285744,
-    "time_to_first_token_ms": 389.1,
-    "e2e_response_time_s": 24.04,
+    "output_tokens_per_second": 20.5255882138329,
+    "time_to_first_token_ms": 386.7,
+    "e2e_response_time_s": 24.75,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 9B (FP8)",
@@ -7138,16 +7413,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.11250000000000002,
     "context_window_tokens": 262000,
-    "output_tokens_per_second": 88.8938153426831,
-    "time_to_first_token_ms": 1940.0,
-    "e2e_response_time_s": 43.3,
+    "output_tokens_per_second": 88.4373036574421,
+    "time_to_first_token_ms": 1958.5,
+    "e2e_response_time_s": 47.17,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4 Fast (non-reasoning)",
@@ -7180,7 +7456,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 4.6 (non-reasoning, high)",
@@ -7213,7 +7490,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ling-2.6-1T",
@@ -7246,7 +7524,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 3 12B",
@@ -7279,7 +7558,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "NVIDIA Nemotron Nano 9B V2 (non-reasoning)",
@@ -7303,16 +7583,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.10250000000000001,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 155.965215688871,
-    "time_to_first_token_ms": 1440.6,
-    "e2e_response_time_s": 4.65,
+    "output_tokens_per_second": 156.762381824565,
+    "time_to_first_token_ms": 1438.3,
+    "e2e_response_time_s": 4.63,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.7 (non-reasoning, high)",
@@ -7336,7 +7617,7 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 10.0,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 75.9855518914857,
+    "output_tokens_per_second": 75.9855518914858,
     "time_to_first_token_ms": 1328.2,
     "e2e_response_time_s": 7.91,
     "e2e_response_time_estimated": true,
@@ -7345,7 +7626,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 397B A17B (non-reasoning)",
@@ -7369,16 +7651,17 @@
     "price_1m_cache_hit": 0.22,
     "blended_price_3_1": 1.0875,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 51.3111849077871,
-    "time_to_first_token_ms": 2590.0,
-    "e2e_response_time_s": 12.33,
+    "output_tokens_per_second": 50.3452452993629,
+    "time_to_first_token_ms": 2572.9,
+    "e2e_response_time_s": 12.5,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 235B 2507",
@@ -7411,7 +7694,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova Micro",
@@ -7435,16 +7719,17 @@
     "price_1m_cache_hit": 0.00875,
     "blended_price_3_1": 0.061250000000000006,
     "context_window_tokens": 130000,
-    "output_tokens_per_second": 213.495609362796,
-    "time_to_first_token_ms": 1336.6,
-    "e2e_response_time_s": 3.68,
+    "output_tokens_per_second": 215.623095907535,
+    "time_to_first_token_ms": 1317.9,
+    "e2e_response_time_s": 3.64,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "gpt-oss-20b (high)",
@@ -7468,16 +7753,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.055,
     "context_window_tokens": 131000,
-    "output_tokens_per_second": 155.973860808578,
-    "time_to_first_token_ms": 1292.7,
-    "e2e_response_time_s": 28.66,
+    "output_tokens_per_second": 153.3328778354,
+    "time_to_first_token_ms": 1269.9,
+    "e2e_response_time_s": 28.9,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 mini (medium)",
@@ -7510,7 +7796,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.6 27B (non-reasoning)",
@@ -7543,7 +7830,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4.1",
@@ -7576,7 +7864,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Command A",
@@ -7609,7 +7898,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 30B",
@@ -7642,7 +7932,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mixtral 8x7B",
@@ -7675,7 +7966,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5",
@@ -7708,7 +8000,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.5 (non-reasoning)",
@@ -7741,7 +8034,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.6V (non-reasoning)",
@@ -7774,7 +8068,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.6 (non-reasoning, high)",
@@ -7807,7 +8102,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Small 3.2 (FP8)",
@@ -7840,7 +8136,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3 (Dec)",
@@ -7873,7 +8170,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2",
@@ -7906,7 +8204,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 14B (FP8)",
@@ -7939,7 +8238,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Sarvam 105B (high)",
@@ -7963,16 +8263,17 @@
     "price_1m_cache_hit": 0.026,
     "blended_price_3_1": 0.07400000000000001,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 213.958087815211,
-    "time_to_first_token_ms": 2213.7,
-    "e2e_response_time_s": 11.87,
+    "output_tokens_per_second": 209.961918942076,
+    "time_to_first_token_ms": 2203.5,
+    "e2e_response_time_s": 12.96,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 3.1 70B Standard",
@@ -8005,7 +8306,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 35B A3B",
@@ -8038,7 +8340,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2.5-Pro (non-reasoning)",
@@ -8071,7 +8374,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 (high)",
@@ -8104,7 +8408,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large 3",
@@ -8137,7 +8442,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 (non-reasoning)",
@@ -8170,7 +8476,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.2 (xhigh)",
@@ -8203,7 +8510,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek R1 Distill Llama 70B",
@@ -8236,7 +8544,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M2.7 (FP8)",
@@ -8269,7 +8578,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.1 (high)",
@@ -8302,7 +8612,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.5 Flash (medium)",
@@ -8335,7 +8646,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4 Opus (non-reasoning)",
@@ -8368,7 +8680,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 27B (non-reasoning)",
@@ -8401,7 +8714,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 VL 30B A3B",
@@ -8434,7 +8748,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.20 0309 (non-reasoning)",
@@ -8467,7 +8782,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (high)",
@@ -8500,7 +8816,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 (low)",
@@ -8533,7 +8850,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.6 (max)",
@@ -8566,7 +8884,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Jamba 1.5 Mini",
@@ -8599,7 +8918,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova Pro",
@@ -8632,7 +8952,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4 Fast",
@@ -8665,7 +8986,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Astra for Law 6.2 (max)",
@@ -8698,7 +9020,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (medium)",
@@ -8731,7 +9054,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.3 Codex (xhigh)",
@@ -8755,16 +9079,17 @@
     "price_1m_cache_hit": 0.175,
     "blended_price_3_1": 4.8125,
     "context_window_tokens": 400000,
-    "output_tokens_per_second": 84.2742459404014,
-    "time_to_first_token_ms": 43246.3,
-    "e2e_response_time_s": 49.18,
+    "output_tokens_per_second": 81.8543742753077,
+    "time_to_first_token_ms": 44981.6,
+    "e2e_response_time_s": 51.09,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Medium 3",
@@ -8797,7 +9122,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.1 (FP8)",
@@ -8830,7 +9156,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "o1",
@@ -8863,7 +9190,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 Pro (xhigh)",
@@ -8896,7 +9224,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "LongCat 2.0 (FP8)",
@@ -8920,16 +9249,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 1.3,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 56.6172951035093,
-    "time_to_first_token_ms": 3392.4,
-    "e2e_response_time_s": 63.28,
+    "output_tokens_per_second": 56.2884812680709,
+    "time_to_first_token_ms": 3441.0,
+    "e2e_response_time_s": 66.2,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova Lite",
@@ -8962,7 +9292,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Seed-OSS-36B-Instruct",
@@ -8995,7 +9326,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 Codex (high)",
@@ -9028,7 +9360,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.5-Air",
@@ -9061,7 +9394,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro (high)",
@@ -9094,7 +9428,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Large (Feb)",
@@ -9127,7 +9462,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 Max",
@@ -9160,7 +9496,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.3 (medium)",
@@ -9193,7 +9530,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 (medium)",
@@ -9226,7 +9564,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4",
@@ -9259,7 +9598,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Lite (high)",
@@ -9283,16 +9623,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 138.042148888616,
-    "time_to_first_token_ms": 20932.0,
-    "e2e_response_time_s": 24.55,
+    "output_tokens_per_second": 136.602590771791,
+    "time_to_first_token_ms": 20939.8,
+    "e2e_response_time_s": 24.6,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Solar Mini 4",
@@ -9316,16 +9657,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.17500000000000002,
     "context_window_tokens": 524288,
-    "output_tokens_per_second": 235.649038538577,
-    "time_to_first_token_ms": 2114.9,
-    "e2e_response_time_s": 27.56,
+    "output_tokens_per_second": 232.792600335938,
+    "time_to_first_token_ms": 2133.4,
+    "e2e_response_time_s": 28.53,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3 Super",
@@ -9358,7 +9700,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.20 0309 v2 (non-reasoning)",
@@ -9391,7 +9734,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2 0905",
@@ -9424,7 +9768,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.6 35B A3B (non-reasoning)",
@@ -9448,16 +9793,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.655,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 93.3246686375851,
-    "time_to_first_token_ms": 3333.4,
-    "e2e_response_time_s": 8.69,
+    "output_tokens_per_second": 92.5746914287855,
+    "time_to_first_token_ms": 3344.3,
+    "e2e_response_time_s": 8.75,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ministral 3 3B",
@@ -9481,16 +9827,17 @@
     "price_1m_cache_hit": 0.01,
     "blended_price_3_1": 0.1,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 145.678791522829,
-    "time_to_first_token_ms": 2125.3,
-    "e2e_response_time_s": 5.56,
+    "output_tokens_per_second": 144.683184353435,
+    "time_to_first_token_ms": 2010.4,
+    "e2e_response_time_s": 5.47,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.7 Max",
@@ -9523,7 +9870,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.6",
@@ -9556,7 +9904,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash (non-reasoning) (Vertex)",
@@ -9589,7 +9938,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 (medium)",
@@ -9622,7 +9972,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Step 3.7 Flash",
@@ -9655,7 +10006,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.2 (non-reasoning)",
@@ -9688,7 +10040,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.2 (non-reasoning)",
@@ -9721,7 +10074,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro (non-reasoning)",
@@ -9754,7 +10108,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (medium)",
@@ -9787,7 +10142,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 (non-reasoning)",
@@ -9820,7 +10176,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 Omni Flash",
@@ -9844,16 +10201,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.275,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 25.0803147228681,
-    "time_to_first_token_ms": 3008.4,
-    "e2e_response_time_s": 22.94,
+    "output_tokens_per_second": 24.760482021562,
+    "time_to_first_token_ms": 2993.9,
+    "e2e_response_time_s": 23.19,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.7",
@@ -9886,7 +10244,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Lite (low)",
@@ -9910,16 +10269,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 131.755701652089,
-    "time_to_first_token_ms": 10253.5,
-    "e2e_response_time_s": 14.05,
+    "output_tokens_per_second": 131.713250261132,
+    "time_to_first_token_ms": 10100.2,
+    "e2e_response_time_s": 13.9,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Magistral Small 1.2",
@@ -9943,16 +10303,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.75,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 83.0543067174905,
-    "time_to_first_token_ms": 2327.1,
-    "e2e_response_time_s": 8.41,
+    "output_tokens_per_second": 83.1375838847332,
+    "time_to_first_token_ms": 2224.9,
+    "e2e_response_time_s": 8.34,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 4 26B A4B (non-reasoning)",
@@ -9976,16 +10337,17 @@
     "price_1m_cache_hit": 0.05,
     "blended_price_3_1": 0.1975,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 103.07963030314615,
-    "time_to_first_token_ms": 1628.1,
-    "e2e_response_time_s": 6.48,
+    "output_tokens_per_second": 103.15918390402916,
+    "time_to_first_token_ms": 1623.8,
+    "e2e_response_time_s": 6.47,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5 (high)",
@@ -10018,7 +10380,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ministral 3 14B",
@@ -10042,16 +10405,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.2,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 71.0981892637419,
-    "time_to_first_token_ms": 3556.9,
-    "e2e_response_time_s": 10.59,
+    "output_tokens_per_second": 71.5289767580304,
+    "time_to_first_token_ms": 3323.1,
+    "e2e_response_time_s": 10.31,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash-Lite (Sep) (non-reasoning) (AI Studio)",
@@ -10084,7 +10448,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4.1 nano",
@@ -10117,7 +10482,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 3.1 8B",
@@ -10150,7 +10516,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4.1 Flash (non-reasoning)",
@@ -10183,7 +10550,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mercury 2.5",
@@ -10207,16 +10575,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.3375,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 578.60411956121,
-    "time_to_first_token_ms": 2216.5,
-    "e2e_response_time_s": 3.08,
+    "output_tokens_per_second": 579.874062791057,
+    "time_to_first_token_ms": 2206.8,
+    "e2e_response_time_s": 3.07,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4 Turbo",
@@ -10249,7 +10618,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Lite (non-reasoning)",
@@ -10273,16 +10643,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 109.915133700573,
-    "time_to_first_token_ms": 1700.0,
-    "e2e_response_time_s": 6.25,
+    "output_tokens_per_second": 108.124176202484,
+    "time_to_first_token_ms": 1686.4,
+    "e2e_response_time_s": 6.31,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nemotron 3 Nano",
@@ -10306,16 +10677,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.105,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 192.967505290926,
-    "time_to_first_token_ms": 1017.4,
-    "e2e_response_time_s": 13.83,
+    "output_tokens_per_second": 191.220032988718,
+    "time_to_first_token_ms": 1006.3,
+    "e2e_response_time_s": 13.71,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Flash Vision (max)",
@@ -10339,16 +10711,17 @@
     "price_1m_cache_hit": 0.00686,
     "blended_price_3_1": 0.3234,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 183.497103959532,
-    "time_to_first_token_ms": 1744.7,
-    "e2e_response_time_s": 43.22,
+    "output_tokens_per_second": 183.33217963898,
+    "time_to_first_token_ms": 1829.9,
+    "e2e_response_time_s": 43.31,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (medium)",
@@ -10381,7 +10754,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 3 Opus",
@@ -10414,7 +10788,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.6 Flash (high) AI Studio",
@@ -10447,7 +10822,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3 Flash (non-reasoning) (AI Studio)",
@@ -10480,7 +10856,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.5 (high)",
@@ -10513,7 +10890,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (non-reasoning)",
@@ -10546,7 +10924,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3 Flash (AI Studio)",
@@ -10579,7 +10958,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 30B A3B 2507 (non-reasoning)",
@@ -10612,7 +10992,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 (low)",
@@ -10645,7 +11026,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Celeris-1",
@@ -10669,16 +11051,17 @@
     "price_1m_cache_hit": 0.02,
     "blended_price_3_1": 0.325,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 751.207434242194,
-    "time_to_first_token_ms": 663.3,
-    "e2e_response_time_s": 1.33,
+    "output_tokens_per_second": 769.156533743386,
+    "time_to_first_token_ms": 669.7,
+    "e2e_response_time_s": 1.32,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (high)",
@@ -10711,7 +11094,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.7 (non-reasoning)",
@@ -10744,7 +11128,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 3 8B",
@@ -10777,7 +11162,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Hermes 4 405B (FP8)",
@@ -10801,16 +11187,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 1.5,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 33.021126403283,
-    "time_to_first_token_ms": 5248.7,
-    "e2e_response_time_s": 40.84,
+    "output_tokens_per_second": 32.9538150667268,
+    "time_to_first_token_ms": 5255.0,
+    "e2e_response_time_s": 41.68,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash-Lite (Sep) (AI Studio)",
@@ -10843,7 +11230,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.2 (medium)",
@@ -10876,7 +11264,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.6 35B A3B",
@@ -10900,16 +11289,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.84375,
     "context_window_tokens": 229376,
-    "output_tokens_per_second": 104.175541002127,
-    "time_to_first_token_ms": 3185.8,
-    "e2e_response_time_s": 35.43,
+    "output_tokens_per_second": 102.431492809849,
+    "time_to_first_token_ms": 3184.1,
+    "e2e_response_time_s": 35.24,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (xhigh)",
@@ -10942,7 +11332,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ling-flash-2.0",
@@ -10975,7 +11366,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 nano (medium)",
@@ -11008,7 +11400,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Flash (high)",
@@ -11041,7 +11434,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4 Opus",
@@ -11074,7 +11468,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (high)",
@@ -11107,7 +11502,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4o (Aug)",
@@ -11140,7 +11536,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.6 27B",
@@ -11173,7 +11570,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Hy3-preview",
@@ -11206,7 +11604,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2.7 Code",
@@ -11230,16 +11629,17 @@
     "price_1m_cache_hit": 0.19,
     "blended_price_3_1": 1.7125,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 80.4093678855573,
-    "time_to_first_token_ms": 6266.3,
-    "e2e_response_time_s": 27.11,
+    "output_tokens_per_second": 80.1486955706047,
+    "time_to_first_token_ms": 6206.3,
+    "e2e_response_time_s": 29.11,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.8 2.4T A95B",
@@ -11263,16 +11663,17 @@
     "price_1m_cache_hit": 0.25,
     "blended_price_3_1": 3.0,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 41.8172720905837,
-    "time_to_first_token_ms": 5858.7,
-    "e2e_response_time_s": 120.21,
+    "output_tokens_per_second": 41.900221119889,
+    "time_to_first_token_ms": 5703.0,
+    "e2e_response_time_s": 126.14,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 nano (medium)",
@@ -11305,7 +11706,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.3 (non-reasoning)",
@@ -11338,7 +11740,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.5 Sonnet",
@@ -11371,7 +11774,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.5 Sonnet (non-reasoning)",
@@ -11404,7 +11808,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 4 Maverick",
@@ -11428,16 +11833,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.4375,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 67.6978102112307,
-    "time_to_first_token_ms": 1160.6,
-    "e2e_response_time_s": 8.55,
+    "output_tokens_per_second": 97.7182091533106,
+    "time_to_first_token_ms": 1172.5,
+    "e2e_response_time_s": 6.29,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.1 (non-reasoning) (FP8)",
@@ -11470,7 +11876,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (Daybreak Blue, max)",
@@ -11503,7 +11910,8 @@
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.6 (non-reasoning)",
@@ -11536,7 +11944,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.3 (high)",
@@ -11569,7 +11978,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ministral 3 8B",
@@ -11593,16 +12003,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.15,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 88.7108618362062,
-    "time_to_first_token_ms": 2268.1,
-    "e2e_response_time_s": 7.9,
+    "output_tokens_per_second": 91.0729244851476,
+    "time_to_first_token_ms": 2194.7,
+    "e2e_response_time_s": 7.68,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 3.3 70B",
@@ -11626,16 +12037,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.64,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 74.5002194805289,
-    "time_to_first_token_ms": 1678.3,
-    "e2e_response_time_s": 8.39,
+    "output_tokens_per_second": 74.9333137257277,
+    "time_to_first_token_ms": 1681.6,
+    "e2e_response_time_s": 8.35,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.8 (max)",
@@ -11668,7 +12080,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (xhigh)",
@@ -11701,7 +12114,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (non-reasoning)",
@@ -11734,7 +12148,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (xhigh)",
@@ -11767,7 +12182,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4.1 mini",
@@ -11800,7 +12216,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Phi-4 Mini",
@@ -11824,16 +12241,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.13124999999999998,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 20.9295742003515,
-    "time_to_first_token_ms": 4749.2,
-    "e2e_response_time_s": 28.64,
+    "output_tokens_per_second": 20.9604983001895,
+    "time_to_first_token_ms": 5169.8,
+    "e2e_response_time_s": 29.02,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Pro Preview (non-reasoning)",
@@ -11857,16 +12275,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 3.4375,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 108.776825996658,
-    "time_to_first_token_ms": 1420.3,
-    "e2e_response_time_s": 6.02,
+    "output_tokens_per_second": 108.030103474815,
+    "time_to_first_token_ms": 1399.8,
+    "e2e_response_time_s": 6.03,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2.5",
@@ -11899,7 +12318,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ling 3.1 Flash",
@@ -11932,7 +12352,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek R1 0528",
@@ -11965,7 +12386,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.7 Plus",
@@ -11989,16 +12411,17 @@
     "price_1m_cache_hit": 0.08,
     "blended_price_3_1": 0.7000000000000001,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 57.6995252377503,
-    "time_to_first_token_ms": 2627.2,
-    "e2e_response_time_s": 53.12,
+    "output_tokens_per_second": 57.6618523390449,
+    "time_to_first_token_ms": 2656.3,
+    "e2e_response_time_s": 54.33,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 (xhigh)",
@@ -12031,7 +12454,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Reka Flash",
@@ -12064,7 +12488,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (high)",
@@ -12097,7 +12522,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 3 70B",
@@ -12130,7 +12556,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "NVIDIA Nemotron Nano 12B v2 VL (non-reasoning)",
@@ -12154,16 +12581,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.30000000000000004,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 132.184685078479,
-    "time_to_first_token_ms": 1451.9,
-    "e2e_response_time_s": 5.23,
+    "output_tokens_per_second": 131.307727335907,
+    "time_to_first_token_ms": 1449.5,
+    "e2e_response_time_s": 5.26,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 3.5 Sonnet (June)",
@@ -12196,7 +12624,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Flash (non-reasoning)",
@@ -12229,7 +12658,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Llama 4 Scout",
@@ -12253,16 +12683,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.34500000000000003,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 95.6226802587401,
-    "time_to_first_token_ms": 1034.5,
-    "e2e_response_time_s": 6.26,
+    "output_tokens_per_second": 95.9128590271611,
+    "time_to_first_token_ms": 1071.5,
+    "e2e_response_time_s": 6.28,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Granite 4.2 8B",
@@ -12286,16 +12717,17 @@
     "price_1m_cache_hit": 0.015,
     "blended_price_3_1": 0.08249999999999999,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 36.1957834499089,
-    "time_to_first_token_ms": 1359.9,
-    "e2e_response_time_s": 143.4,
+    "output_tokens_per_second": 37.6356821104349,
+    "time_to_first_token_ms": 1338.6,
+    "e2e_response_time_s": 130.36,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 mini (non-reasoning)",
@@ -12328,7 +12760,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.2 Exp",
@@ -12361,7 +12794,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 32B",
@@ -12394,7 +12828,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 (high)",
@@ -12427,7 +12862,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Hy3",
@@ -12460,7 +12896,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 8B (non-reasoning)",
@@ -12493,7 +12930,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3 Pro Preview (low) (Vertex)",
@@ -12526,7 +12964,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Jamba 1.5 Large",
@@ -12559,7 +12998,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen2.5 72B",
@@ -12592,7 +13032,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Hy3-preview (non-reasoning)",
@@ -12625,7 +13066,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4o mini",
@@ -12658,7 +13100,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Omni 30B A3B",
@@ -12682,16 +13125,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.43,
     "context_window_tokens": 65536,
-    "output_tokens_per_second": 82.5997650471549,
-    "time_to_first_token_ms": 1223.4,
-    "e2e_response_time_s": 31.6,
+    "output_tokens_per_second": 82.9571105363303,
+    "time_to_first_token_ms": 1218.1,
+    "e2e_response_time_s": 31.08,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (high)",
@@ -12724,7 +13168,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2.5 (non-reasoning)",
@@ -12757,7 +13202,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 mini (xhigh)",
@@ -12790,7 +13236,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3.1 Pro Preview (Vertex)",
@@ -12814,16 +13261,17 @@
     "price_1m_cache_hit": 0.2,
     "blended_price_3_1": 4.5,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 123.412004311443,
-    "time_to_first_token_ms": 14867.9,
-    "e2e_response_time_s": 18.92,
+    "output_tokens_per_second": 122.345599596797,
+    "time_to_first_token_ms": 14760.2,
+    "e2e_response_time_s": 18.85,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 mini (minimal)",
@@ -12856,7 +13304,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K2 Thinking",
@@ -12889,7 +13338,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiMo-V2-Flash",
@@ -12922,7 +13372,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Pro (max)",
@@ -12955,7 +13406,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 32B (non-reasoning)",
@@ -12988,7 +13440,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.6 (low)",
@@ -13021,7 +13474,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4o (Nov)",
@@ -13054,7 +13508,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 nano (non-reasoning)",
@@ -13087,7 +13542,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.5 Haiku (non-reasoning)",
@@ -13120,7 +13576,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 mini (medium)",
@@ -13153,7 +13610,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 (minimal)",
@@ -13186,7 +13644,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 Instant (June 2026)",
@@ -13210,16 +13669,17 @@
     "price_1m_cache_hit": 0.5,
     "blended_price_3_1": 11.25,
     "context_window_tokens": 400000,
-    "output_tokens_per_second": 151.575540000464,
-    "time_to_first_token_ms": 1342.6,
-    "e2e_response_time_s": 4.64,
+    "output_tokens_per_second": 150.154990974596,
+    "time_to_first_token_ms": 1366.5,
+    "e2e_response_time_s": 4.7,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.20 0309 v2",
@@ -13252,7 +13712,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 (low)",
@@ -13285,7 +13746,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Step 3.5 Flash",
@@ -13318,7 +13780,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.7-Flash (non-reasoning)",
@@ -13351,7 +13814,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.6 (high)",
@@ -13384,7 +13848,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "gpt-oss-120b (low)",
@@ -13408,16 +13873,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.26249999999999996,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 193.363596305844,
-    "time_to_first_token_ms": 1001.1,
-    "e2e_response_time_s": 4.16,
+    "output_tokens_per_second": 196.05179408661,
+    "time_to_first_token_ms": 992.3,
+    "e2e_response_time_s": 4.12,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "o3-pro",
@@ -13450,7 +13916,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Terra (low)",
@@ -13483,7 +13950,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.1 Opus",
@@ -13516,7 +13984,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Fable 5",
@@ -13549,7 +14018,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 VL 30B A3B",
@@ -13582,7 +14052,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemma 4 31B (non-reasoning)",
@@ -13606,16 +14077,17 @@
     "price_1m_cache_hit": 0.08,
     "blended_price_3_1": 0.35,
     "context_window_tokens": 262144,
-    "output_tokens_per_second": 53.795807834261154,
-    "time_to_first_token_ms": 3705.8,
-    "e2e_response_time_s": 13.0,
+    "output_tokens_per_second": 52.8008168621742,
+    "time_to_first_token_ms": 4276.2,
+    "e2e_response_time_s": 13.75,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.1 (non-reasoning)",
@@ -13648,7 +14120,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 3 Pro Preview (high) (Vertex)",
@@ -13681,7 +14154,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-4.6V",
@@ -13714,7 +14188,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Hermes 4 405B (non-reasoning) (FP8)",
@@ -13738,16 +14213,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 1.5,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 26.5621749253937,
-    "time_to_first_token_ms": 13246.8,
-    "e2e_response_time_s": 32.07,
+    "output_tokens_per_second": 27.1865708788228,
+    "time_to_first_token_ms": 11616.7,
+    "e2e_response_time_s": 30.01,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (non-reasoning)",
@@ -13780,7 +14256,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.4 nano (xhigh)",
@@ -13813,7 +14290,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Spark 1.3 (xhigh)",
@@ -13846,7 +14324,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (non-reasoning)",
@@ -13879,7 +14358,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 VL 235B A22B",
@@ -13912,7 +14392,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Muse Spark 1.1 (xhigh)",
@@ -13945,7 +14426,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.2",
@@ -13978,7 +14460,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Flash (max)",
@@ -14011,7 +14494,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 3.7 Sonnet (non-reasoning) Vertex",
@@ -14044,7 +14528,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (max)",
@@ -14085,7 +14570,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": null,
       "agent": null,
@@ -14099,7 +14584,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Sol (xhigh)",
@@ -14132,7 +14618,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-6 Sol (xhigh)",
@@ -14165,7 +14652,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Coder 30B A3B",
@@ -14198,7 +14686,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Reka Flash 3",
@@ -14222,16 +14711,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.125,
     "context_window_tokens": 53970,
-    "output_tokens_per_second": 59.8935018575707,
-    "time_to_first_token_ms": 686.4,
-    "e2e_response_time_s": 28.31,
+    "output_tokens_per_second": 67.9978615273509,
+    "time_to_first_token_ms": 726.9,
+    "e2e_response_time_s": 26.86,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4.1 Flash (max)",
@@ -14272,7 +14762,7 @@
       "source_sha256": "09d810986777c92b75b40a58a1829e0318e34cb5693ecae970b3145852271ba7",
       "categories_sha256": "5d84b7aeec4e2656cf70eb289aa73034f8d9d7f9b7459b3f16c8050ad9069c0d",
       "commit": null,
-      "retrieved_at": "2026-12-07T13:24:25.262056+00:00",
+      "retrieved_at": "2026-12-07T19:53:44.291067+00:00",
       "reasoning_effort": "max",
       "model_revision": "2026-09-10",
       "agent": null,
@@ -14286,7 +14776,8 @@
           "expected": 3
         }
       }
-    }
+    },
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.6 Luna (non-reasoning)",
@@ -14319,7 +14810,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 4.6 (max)",
@@ -14352,7 +14844,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.1 Terminus (non-reasoning)",
@@ -14385,7 +14878,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5 nano (high)",
@@ -14418,7 +14912,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Ling 3.0 Flash",
@@ -14451,7 +14946,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.5 Instant (May 2026)",
@@ -14484,7 +14980,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Mistral Small 3",
@@ -14517,7 +15014,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.2 (non-reasoning)",
@@ -14550,7 +15048,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "o1-pro",
@@ -14583,7 +15082,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-4o (May)",
@@ -14616,7 +15116,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 4.7 (max)",
@@ -14649,7 +15150,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 14B (non-reasoning) (FP8)",
@@ -14682,7 +15184,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Phi-4",
@@ -14706,16 +15209,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.21875,
     "context_window_tokens": 16384,
-    "output_tokens_per_second": 39.11154855643,
-    "time_to_first_token_ms": 1967.0,
-    "e2e_response_time_s": 14.75,
+    "output_tokens_per_second": 39.2432627179061,
+    "time_to_first_token_ms": 1967.3,
+    "e2e_response_time_s": 14.71,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.5 35B A3B (non-reasoning)",
@@ -14748,7 +15252,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 5 (medium)",
@@ -14781,7 +15286,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5 (non-reasoning)",
@@ -14814,7 +15320,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "NVIDIA Nemotron Nano 9B V2",
@@ -14838,16 +15345,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.10250000000000001,
     "context_window_tokens": 131072,
-    "output_tokens_per_second": 154.497590503367,
-    "time_to_first_token_ms": 1422.7,
-    "e2e_response_time_s": 9.74,
+    "output_tokens_per_second": 155.28639057307,
+    "time_to_first_token_ms": 1428.6,
+    "e2e_response_time_s": 10.06,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Sonnet 4.6 (non-reasoning, low)",
@@ -14880,7 +15388,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude 4.1 Opus (non-reasoning)",
@@ -14913,7 +15422,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 30B (non-reasoning) (FP8)",
@@ -14946,7 +15456,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3.6 Plus",
@@ -14979,7 +15490,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Pro Preview (low)",
@@ -15003,16 +15515,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 3.4375,
     "context_window_tokens": 256000,
-    "output_tokens_per_second": 92.2618350216521,
-    "time_to_first_token_ms": 6714.5,
-    "e2e_response_time_s": 12.13,
+    "output_tokens_per_second": 91.7833190007644,
+    "time_to_first_token_ms": 7034.0,
+    "e2e_response_time_s": 12.48,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Gemini 2.5 Flash-Lite (AI Studio)",
@@ -15045,7 +15558,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "MiniMax-M2",
@@ -15078,7 +15592,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GLM-5.2 (max)",
@@ -15111,7 +15626,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Kimi K3 (max)",
@@ -15144,7 +15660,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V3.1 (non-reasoning)",
@@ -15177,7 +15694,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Nova 2.0 Lite (medium)",
@@ -15201,16 +15719,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.85,
     "context_window_tokens": 1000000,
-    "output_tokens_per_second": 142.679192781245,
-    "time_to_first_token_ms": 20479.1,
-    "e2e_response_time_s": 23.98,
+    "output_tokens_per_second": 141.920727325999,
+    "time_to_first_token_ms": 20984.3,
+    "e2e_response_time_s": 24.51,
     "e2e_response_time_estimated": true,
     "reasoning": true,
     "open_weights": false,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Qwen3 Coder Next",
@@ -15234,16 +15753,17 @@
     "price_1m_cache_hit": null,
     "blended_price_3_1": 0.675,
     "context_window_tokens": 128000,
-    "output_tokens_per_second": 65.22907825458435,
-    "time_to_first_token_ms": 1443.7,
-    "e2e_response_time_s": 9.11,
+    "output_tokens_per_second": 62.73758679148655,
+    "time_to_first_token_ms": 1481.7,
+    "e2e_response_time_s": 9.45,
     "e2e_response_time_estimated": true,
     "reasoning": false,
     "open_weights": true,
     "deprecated": false,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "GPT-5.1 Codex mini (high)",
@@ -15276,7 +15796,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Grok 4.3 (low)",
@@ -15309,7 +15830,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "DeepSeek V4 Flash 0731 (max)",
@@ -15342,7 +15864,8 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   },
   {
     "name": "Claude Opus 5 (medium)",
@@ -15375,6 +15898,7 @@
     "deprecated": true,
     "livebench_coding": null,
     "livebench_agentic_coding": null,
-    "livebench": null
+    "livebench": null,
+    "scraped_at": "2026-12-07T19:53:44Z"
   }
 ]
