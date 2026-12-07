@@ -1,0 +1,1 @@
+Show an ISO-8601 UTC timestamp and elapsed time for the loaded models data. Preserve chart usability and the JSON array consumed by existing clients. Refresh production models.json and verify both values on GitHub Pages.

@@ -24,6 +24,10 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 ## In Progress
 
+- [~] [8] Show the last successful models scrape and elapsed time on the
+      intelligence vs cost chart
+      <!-- hai:{"id":"simple-56eb64e7-2c78-4114-8dbe-aff8588eb570","createdAt":"2026-12-07T19:52:58.684Z","updatedAt":"2026-12-07T19:52:58.684Z"} -->
+
 ## Completed / Accepted
 
 - [x] [7] Restore the November 14 daily refresh after provider rows lost model
@@ -76,9 +80,11 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 [6]: docs/tasks/6-restore-daily-model-refresh-after-artificial-analysis-changed-its-data.md
 
-<!-- hai:reserved-numbers:1,2,3,4,5,6,7 -->
+<!-- hai:reserved-numbers:1,2,3,4,5,6,7,8 -->
 
 [7]: docs/tasks/7-restore-the-november-14-daily-refresh-after-provider-rows-lost-model-i.md
+
+[8]: docs/tasks/8-show-the-last-successful-models-scrape-and-elapsed-time-on-the-intelli.md
 
 ## Rules
 
