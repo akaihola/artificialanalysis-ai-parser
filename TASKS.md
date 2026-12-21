@@ -24,15 +24,15 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 ## In Progress
 
-- [~] [9] Restore the December daily refresh after the models leaderboard
-      dropped its release list
-      <!-- hai:{"id":"simple-5089a951-015e-4fc8-a639-40d3a6e5e7c0","createdAt":"2026-12-21T05:45:48.980Z","updatedAt":"2026-12-21T05:45:48.980Z"} -->
-
 - [~] [8] Show the last successful models scrape and elapsed time on the
       intelligence vs cost chart
       <!-- hai:{"id":"simple-56eb64e7-2c78-4114-8dbe-aff8588eb570","createdAt":"2026-12-07T19:52:58.684Z","updatedAt":"2026-12-07T19:52:58.684Z"} -->
 
 ## Completed / Accepted
+
+- [ ] [9] Restore the December daily refresh after the models leaderboard
+      dropped its release list
+      <!-- hai:{"id":"simple-5089a951-015e-4fc8-a639-40d3a6e5e7c0","createdAt":"2026-12-21T05:45:48.980Z","updatedAt":"2026-12-21T06:24:48.413Z"} -->
 
 - [x] [7] Restore the November 14 daily refresh after provider rows lost model
       identities.
