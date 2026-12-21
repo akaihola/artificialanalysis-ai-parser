@@ -30,10 +30,6 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 ## Completed / Accepted
 
-- [ ] [9] Restore the December daily refresh after the models leaderboard
-      dropped its release list
-      <!-- hai:{"id":"simple-5089a951-015e-4fc8-a639-40d3a6e5e7c0","createdAt":"2026-12-21T05:45:48.980Z","updatedAt":"2026-12-21T06:24:48.413Z"} -->
-
 - [x] [7] Restore the November 14 daily refresh after provider rows lost model
       identities.
       <!-- hai:{"id":"simple-24650dd4-1d8d-4022-832a-708466a40b29","createdAt":"2026-11-14T11:41:43.707Z","updatedAt":"2026-11-15T13:21:51.497Z"} -->
@@ -90,8 +86,6 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 [8]: docs/tasks/8-show-the-last-successful-models-scrape-and-elapsed-time-on-the-intelli.md
 
-[9]: docs/tasks/9-restore-the-december-daily-refresh-after-the-models-leaderboard-droppe.md
-
 ## Rules
 
 Here are the rules for TASKS.md usage:
@@ -116,11 +110,10 @@ same time.
 
 ### TASKS.md maintenance sessions
 
-- In `## Completed / Accepted`, `- [ ] [N] summary` or `- [ ] [*] summary`
-  means completed work awaiting user acceptance. `- [x] [N] summary` or
-  `- [x] [*] summary` means the user has accepted it. Only user acceptance
-  changes `[ ]` to `[x]`; completion, tests and deployment do not.
-- Move newly completed issues into `## Completed / Accepted` with `[ ]`.
+- This fork is a personal project. New work finishes after merge, testing and
+  independent review.
+- For older entries in `## Completed / Accepted`, an unchecked box means the
+  work awaits acceptance. A checked box means the user accepted it.
 - During the next maintenance run, remove only `[x]` issues from this section,
   plus their unused description files and reference-style links. Keep `[ ]`
   issues and any files or links still referenced by another issue.
@@ -137,8 +130,6 @@ same time.
   and `docs/tasks/` before assigning it.
 - Verify status changes against repository history and available task-workflow evidence
   before moving issues.
-- Any completed tasks which haven't yet been moved from `## In Progress` to
-  `## Completed / Accepted` should be moved there.
 - Any in progress tasks which haven't yet been moved from `## Ordered backlog` or
   `## Scheduled` to `## In Progress` should be moved there.
 - Ensure there are no duplicate sections, and that they are in the correct order:
@@ -179,10 +170,9 @@ same time.
 
 3. Merge and deploy (typically by last steps of a task workflow)
 
-- Merge the rebased branch on `master`, and remove the worktree and branch.
-- Move the issue from `## In Progress` to `## Completed / Accepted` in TASKS.md with `[ ]`,
-  pending user acceptance, and commit.
-- Do any deployment steps if defined in the general development workflow.
+- Merge the rebased branch into `master` and verify deployment where applicable.
+- Remove the task entry, description and plan through Hai. Record checks in the finishing commit.
+- Remove the clean, merged worktree. Retain the branch while its T3 thread exists.
 
 When TASKS.md conflicts during a rebase or merge:
 
