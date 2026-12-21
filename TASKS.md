@@ -24,6 +24,10 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 ## In Progress
 
+- [~] [9] Restore the December daily refresh after the models leaderboard
+      dropped its release list
+      <!-- hai:{"id":"simple-5089a951-015e-4fc8-a639-40d3a6e5e7c0","createdAt":"2026-12-21T05:45:48.980Z","updatedAt":"2026-12-21T05:45:48.980Z"} -->
+
 - [~] [8] Show the last successful models scrape and elapsed time on the
       intelligence vs cost chart
       <!-- hai:{"id":"simple-56eb64e7-2c78-4114-8dbe-aff8588eb570","createdAt":"2026-12-07T19:52:58.684Z","updatedAt":"2026-12-07T19:52:58.684Z"} -->
@@ -80,11 +84,13 @@ Rules for TASKS.md usage are at the bottom of the file.
 
 [6]: docs/tasks/6-restore-daily-model-refresh-after-artificial-analysis-changed-its-data.md
 
-<!-- hai:reserved-numbers:1,2,3,4,5,6,7,8 -->
+<!-- hai:reserved-numbers:1,2,3,4,5,6,7,8,9 -->
 
 [7]: docs/tasks/7-restore-the-november-14-daily-refresh-after-provider-rows-lost-model-i.md
 
 [8]: docs/tasks/8-show-the-last-successful-models-scrape-and-elapsed-time-on-the-intelli.md
+
+[9]: docs/tasks/9-restore-the-december-daily-refresh-after-the-models-leaderboard-droppe.md
 
 ## Rules
 

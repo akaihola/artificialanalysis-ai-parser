@@ -238,6 +238,21 @@ def fetch_model_catalog(timeout=60):
     raise ValueError("model catalog manifest not found")
 
 
+def catalog_releases(timeout):
+    """List families with release date and creator from the model catalog.
+
+    The models leaderboard stopped embedding this list in December 2026.
+    """
+    releases = {}
+    for m in fetch_model_catalog(timeout):
+        release = m["release"]
+        releases.setdefault(release["slug"], {
+            "slug": release["slug"], "name": release.get("name"),
+            "releaseDate": m.get("releaseDate"), "creator": m.get("creator"),
+        })
+    return list(releases.values())
+
+
 def restore_model_slugs(values, array_key, timeout):
     """Restore missing variant slugs without merging reasoning efforts."""
     providers = array_key == "rows"
@@ -308,7 +323,10 @@ def fetch_rsc(url=RSC_URL, timeout=60):
             array_key = ("rows" if urlsplit(url).path == "/leaderboards/providers"
                          else "models")
             restore_model_slugs(values, array_key, timeout)
-            array_json = json.dumps({array_key: values}, separators=(",", ":"))
+            appended = {array_key: values}
+            if array_key == "models" and not any(json_arrays(text, "releases")):
+                appended["releases"] = catalog_releases(timeout)
+            array_json = json.dumps(appended, separators=(",", ":"))
             raw += b"\nparser:" + array_json.encode()
             print(f"Downloaded full {array_key}: {len(values):,} entries")
         return raw

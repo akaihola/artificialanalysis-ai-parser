@@ -112,6 +112,28 @@ class ParserTests(unittest.TestCase):
         self.assertIsNotNone(by_slug["gpt-6-astra"]["livebench_coding"])
         self.assertIsNone(by_slug["gpt-6-astra-xhigh"]["livebench_coding"])
 
+    def test_catalog_supplies_releases_missing_from_leaderboard(self):
+        # Since December 2026 the leaderboard has slugs but no releases list.
+        model = {"id": "id-1", "slug": "test", "releaseSlug": "test-family",
+                 "name": "Test model (Xhigh)", "intelligenceIndexCostPerTask": 0.25,
+                 "medianEndToEndResponseTimeSeconds": 60,
+                 "scicode": 0, "terminalBench40": 0}
+        catalog = [{**model, "releaseDate": "2026-09-22",
+                    "release": {"slug": "test-family", "name": "Test Family"},
+                    "creator": {"slug": "test-lab", "name": "Test Lab"}}]
+        responses = [Download(stream("manifest", {"path": "/data/scores.txt"})),
+                     Download(json.dumps([model]).encode())]
+        with patch.object(parser, "urlopen", side_effect=responses), patch.object(
+            parser, "fetch_model_catalog", return_value=catalog
+        ), contextlib.redirect_stdout(io.StringIO()):
+            models_raw = parser.fetch_rsc(parser.MODELS_RSC_URL)
+        with tempfile.TemporaryDirectory() as directory:
+            data = self.run_main(directory, stream("rows", [ROW]), models_raw)
+        self.assertEqual({k: data[0][k] for k in [
+            "family", "family_name", "lab", "lab_name", "released",
+        ]}, {"family": "test-family", "family_name": "Test Family", "lab": "test-lab",
+             "lab_name": "Test Lab", "released": "2026-09-22"})
+
     def test_catalog_mismatch_preserves_output(self):
         fixture = json.loads(
             (FIXTURES / "aa-leaderboards-2026-11-14.json").read_text()
@@ -275,7 +297,8 @@ class ParserTests(unittest.TestCase):
                     "path": "/data/test.txt", "key": public_key.hex(),
                 }}).encode()
                 responses = [Download(page), Download(encrypted)]
-                with patch.object(parser, "urlopen", side_effect=responses) as fetch:
+                with patch.object(parser, "urlopen", side_effect=responses) as fetch, \
+                        patch.object(parser, "fetch_model_catalog", return_value=[]):
                     raw = parser.fetch_rsc(url)
                 if key == "rows":
                     self.assertEqual(parser.extract_rows(raw), values)
